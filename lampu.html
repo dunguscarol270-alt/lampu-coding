@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lampu On / Off</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            padding-top: 50px;
+        }
+        img {
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Website Lampu Sederhana</h1>
+    <p>Klik tombol untuk menyalakan atau mematikan lampu</p>
+
+    <img id="lampu" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Lampu Mati">
+
+    <br><br>
+
+    <button onclick="lampuNyala()">Nyalakan Lampu</button>
+    <button onclick="lampuMati()">Matikan Lampu</button>
+
+    <script>
+        function lampuNyala() {
+            document.getElementById("lampu").src = "https://www.w3schools.com/js/pic_bulbon.gif";
+        }
+
+        function lampuMati() {
+            document.getElementById("lampu").src = "https://www.w3schools.com/js/pic_bulboff.gif";
+        }
+    </script>
+
+</body>
+</html>
